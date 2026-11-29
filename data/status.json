@@ -1,43 +1,44 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2564
+    "records": 2542
   },
   "now_hk": {
     "status": "ok",
-    "records": 4187
+    "records": 4245
   },
   "elta": {
     "status": "ok",
-    "records": 874
+    "records": 865
   },
   "allente_se": {
     "status": "ok",
-    "records": 806
+    "records": 802
   },
   "allente_no": {
     "status": "ok",
-    "records": 695
+    "records": 711
   },
   "ee_uk": {
     "status": "ok",
-    "records": 7118,
+    "records": 7130,
     "notes": [
-      "tvguide.co.uk 采集 6922 条（6922 去重），其中有图 6877 条。"
+      "tvguide.co.uk 采集 6939 条（6939 去重），其中有图 6893 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1443,
+    "records": 1422,
     "notes": [
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: A. De Minaur (AUS) - F. Auger-Aliassime (CAN), ABN AMRO Open in Rotterdam (NLD), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: N. Djokovic (SRB) - A. de Minaur (AUS), China Open in Peking (China), Finale'",
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: A. de Minaur (AUS) - C. Alcaraz (ESP), Erste Bank Open in Wien (Österreich), Finale'"
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: A. de Minaur (AUS) - C. Alcaraz (ESP), Erste Bank Open in Wien (Österreich), Finale'",
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 250: T. Machac (CZE) - U. Humbert (FRA), Adelaide International in Adelaide (AUS), Finale'"
     ]
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 103
+    "records": 109
   },
   "sbb_rs": {
     "status": "ok",
@@ -45,14 +46,12 @@
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 365
+    "records": 367
   },
   "player_pl": {
     "status": "ok",
-    "records": 710,
+    "records": 693,
     "notes": [
-      "Player.pl Eleven Sports 1 跳过无法翻译的标题：'Formuła 2: Grand Prix Kataru: Sprint'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Biegi narciarskie: Zawody Pucharu Świata w Ruce - kwalifikacje do biegów sprinterskich stylem klasycznym kobiet i mężczyzn'",
       "Player.pl Eleven Sports 1 跳过无法翻译的标题：'Formuła 2: Grand Prix Kataru: Sprint'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
@@ -63,19 +62,35 @@
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
-      "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'"
+      "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
+      "Player.pl Eleven Sports 1 跳过无法翻译的标题：'Formuła 2: Grand Prix Abu Zabi: Sprint'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle - studio'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle - studio'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 108,
+    "records": 114,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1012,
+    "records": 1003,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -95,31 +110,31 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 44
+    "records": 43
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 19
+    "records": 17
   },
   "epgshare": {
     "status": "ok",
-    "records": 1074
+    "records": 1056
   },
   "sling": {
     "status": "ok",
-    "records": 156
+    "records": 158
   },
   "espn": {
     "status": "ok",
-    "records": 563
+    "records": 569
   },
   "xmltv": {
     "status": "ok",
-    "channels": 198,
-    "programmes": 22051,
+    "channels": 197,
+    "programmes": 22056,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-11-28T01:52:17Z",
-  "total_records": 22051
+  "generated_at": "2026-11-29T00:17:07Z",
+  "total_records": 22056
 }
