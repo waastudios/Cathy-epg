@@ -1,57 +1,57 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2553
+    "records": 2513
   },
   "now_hk": {
     "status": "ok",
-    "records": 4281
+    "records": 4120
   },
   "elta": {
     "status": "ok",
-    "records": 849
+    "records": 819
   },
   "allente_se": {
     "status": "ok",
-    "records": 802
+    "records": 813
   },
   "allente_no": {
     "status": "ok",
-    "records": 712
+    "records": 703
   },
   "ee_uk": {
     "status": "ok",
-    "records": 7131,
+    "records": 7147,
     "notes": [
-      "tvguide.co.uk 采集 6960 条（6960 去重），其中有图 6918 条。"
+      "tvguide.co.uk 采集 6976 条（6976 去重），其中有图 6931 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
     "records": 1402,
     "notes": [
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: A. De Minaur (AUS) - F. Auger-Aliassime (CAN), ABN AMRO Open in Rotterdam (NLD), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: N. Djokovic (SRB) - A. de Minaur (AUS), China Open in Peking (China), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: A. de Minaur (AUS) - C. Alcaraz (ESP), Erste Bank Open in Wien (Österreich), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 250: T. Machac (CZE) - U. Humbert (FRA), Adelaide International in Adelaide (AUS), Finale'",
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：\"ATP 250: K. Majchrzak (POL) - A. de Minaur (AUS), Libema Open in s'Hertogenbosch (NED), Finale\""
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：\"ATP 250: K. Majchrzak (POL) - A. de Minaur (AUS), Libema Open in s'Hertogenbosch (NED), Finale\"",
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'WTA 500: M. Andreeva - V. Mboko (CAN), Adelaide International in Adelaide (AUS), Finale'"
     ]
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 122
+    "records": 104
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 204
+    "records": 196
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 364
+    "records": 366
   },
   "player_pl": {
     "status": "ok",
-    "records": 673,
+    "records": 657,
     "notes": [
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
@@ -94,19 +94,30 @@
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'"
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 69,
+    "records": 112,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1015,
+    "records": 1006,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -126,15 +137,15 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 41
+    "records": 38
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 19
+    "records": 17
   },
   "epgshare": {
     "status": "ok",
-    "records": 1062
+    "records": 1061
   },
   "sling": {
     "status": "ok",
@@ -142,15 +153,15 @@
   },
   "espn": {
     "status": "ok",
-    "records": 553
+    "records": 548
   },
   "xmltv": {
     "status": "ok",
-    "channels": 197,
-    "programmes": 22018,
+    "channels": 198,
+    "programmes": 21788,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-11-30T01:06:29Z",
-  "total_records": 22018
+  "generated_at": "2026-12-01T08:55:31Z",
+  "total_records": 21788
 }
