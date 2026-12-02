@@ -1,15 +1,15 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2513
+    "records": 2549
   },
   "now_hk": {
     "status": "ok",
-    "records": 4120
+    "records": 3928
   },
   "elta": {
     "status": "ok",
-    "records": 819
+    "records": 816
   },
   "allente_se": {
     "status": "ok",
@@ -17,21 +17,19 @@
   },
   "allente_no": {
     "status": "ok",
-    "records": 703
+    "records": 714
   },
   "ee_uk": {
     "status": "ok",
-    "records": 7147,
+    "records": 7191,
     "notes": [
-      "tvguide.co.uk 采集 6976 条（6976 去重），其中有图 6931 条。"
+      "tvguide.co.uk 采集 7015 条（7015 去重），其中有图 6957 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1402,
+    "records": 1390,
     "notes": [
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: N. Djokovic (SRB) - A. de Minaur (AUS), China Open in Peking (China), Finale'",
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 500: A. de Minaur (AUS) - C. Alcaraz (ESP), Erste Bank Open in Wien (Österreich), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 250: T. Machac (CZE) - U. Humbert (FRA), Adelaide International in Adelaide (AUS), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：\"ATP 250: K. Majchrzak (POL) - A. de Minaur (AUS), Libema Open in s'Hertogenbosch (NED), Finale\"",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'WTA 500: M. Andreeva - V. Mboko (CAN), Adelaide International in Adelaide (AUS), Finale'"
@@ -39,19 +37,19 @@
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 104
+    "records": 116
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 196
+    "records": 199
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 366
+    "records": 364
   },
   "player_pl": {
     "status": "ok",
-    "records": 657,
+    "records": 658,
     "notes": [
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
@@ -72,13 +70,13 @@
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle - studio'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle - studio'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - kwalifikacje'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle - studio'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
@@ -105,19 +103,27 @@
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'"
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 112,
+    "records": 106,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1006,
+    "records": 1015,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -137,15 +143,15 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 38
+    "records": 35
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 17
+    "records": 8
   },
   "epgshare": {
     "status": "ok",
-    "records": 1061
+    "records": 1087
   },
   "sling": {
     "status": "ok",
@@ -153,15 +159,15 @@
   },
   "espn": {
     "status": "ok",
-    "records": 548
+    "records": 560
   },
   "xmltv": {
     "status": "ok",
     "channels": 198,
-    "programmes": 21788,
+    "programmes": 21715,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-01T08:55:31Z",
-  "total_records": 21788
+  "generated_at": "2026-12-02T15:31:12Z",
+  "total_records": 21715
 }
