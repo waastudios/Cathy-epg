@@ -1,47 +1,48 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2549
+    "records": 2601
   },
   "now_hk": {
     "status": "ok",
-    "records": 3928
+    "records": 4278
   },
   "elta": {
     "status": "ok",
-    "records": 816
+    "records": 813
   },
   "allente_se": {
     "status": "ok",
-    "records": 813
+    "records": 819
   },
   "allente_no": {
     "status": "ok",
-    "records": 714
+    "records": 709
   },
   "ee_uk": {
     "status": "ok",
-    "records": 7191,
+    "records": 7204,
     "notes": [
-      "tvguide.co.uk 采集 7015 条（7015 去重），其中有图 6957 条。"
+      "tvguide.co.uk 采集 7023 条（7023 去重），其中有图 6977 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1390,
+    "records": 1356,
     "notes": [
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'ATP 250: T. Machac (CZE) - U. Humbert (FRA), Adelaide International in Adelaide (AUS), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：\"ATP 250: K. Majchrzak (POL) - A. de Minaur (AUS), Libema Open in s'Hertogenbosch (NED), Finale\"",
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'WTA 500: M. Andreeva - V. Mboko (CAN), Adelaide International in Adelaide (AUS), Finale'"
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'WTA 500: M. Andreeva - V. Mboko (CAN), Adelaide International in Adelaide (AUS), Finale'",
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'WTA 500: L. Fernandez (CAN) - T. Gibson (AUS), Singapore Tennis Open in Singapore, Finale'"
     ]
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 116
+    "records": 113
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 199
+    "records": 203
   },
   "virgin_uk": {
     "status": "ok",
@@ -49,7 +50,7 @@
   },
   "player_pl": {
     "status": "ok",
-    "records": 658,
+    "records": 660,
     "notes": [
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
@@ -111,19 +112,25 @@
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'"
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 106,
+    "records": 113,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1015,
+    "records": 1026,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -143,31 +150,31 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 35
+    "records": 36
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 8
+    "records": 19
   },
   "epgshare": {
     "status": "ok",
-    "records": 1087
+    "records": 1117
   },
   "sling": {
     "status": "ok",
-    "records": 166
+    "records": 169
   },
   "espn": {
     "status": "ok",
-    "records": 560
+    "records": 564
   },
   "xmltv": {
     "status": "ok",
     "channels": 198,
-    "programmes": 21715,
+    "programmes": 22164,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-02T15:31:12Z",
-  "total_records": 21715
+  "generated_at": "2026-12-03T20:10:17Z",
+  "total_records": 22164
 }
