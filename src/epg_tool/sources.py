@@ -3043,12 +3043,15 @@ def collect_pluto_tv(days: int = 7, pause_seconds: float = 0.5) -> list[Programm
 
 # Sling TV 是美国 Live TV 服务；其节目指南由平台方 MoveTV 的 CMS 以公开
 # CDN 文件形式发布（Kodi 的 Sling TV 插件同款数据源），频道清单与 24 小时
-# 节目窗接口均可匿名访问、无需登录。本采集器只取 USA Network 全国主
-# feed（清单中的 USAHD，Gracenote 58452）：USA 4K 为独立 4K 频道、
-# ZOOMUSA 为隐藏频道，均不取。标题本身为英文，直接发布。
+# 节目窗接口均可匿名访问、无需登录。本采集器只取 USA Network 东岸全国
+# feed（清单中的 USAHD，Gracenote 58452，tvg-id 为 usanetwork.east.us）：
+# USA 4K 为独立 4K 频道、ZOOMUSA 为隐藏频道，均不取；2026-12-04 核查
+# Sling 频道总表 1537 台，确认其中无 USA 西部台。西部台
+#（usanetwork.west.us）见下方的 collect_usa_west，取自 USA Network
+# 官网的 Gracenote 节目单。标题本身为英文，直接发布。
 SLING_CMS_URL = "https://cbd46b77.cdn.cms.movetv.com"
 SLING_CHANNELS_URL = SLING_CMS_URL + "/cms/publish3/domain/summary/ums/1.json"
-SLING_USA_XMLTV_ID = "usanetwork.us"
+SLING_USA_XMLTV_ID = "usanetwork.east.us"
 
 
 def _sling_schedule_window(session: requests.Session, guid: str, window_start: datetime) -> list[dict]:
@@ -3281,6 +3284,112 @@ def collect_espn(days: int = 7, pause_seconds: float = 0.5) -> list[Programme]:
     records = _deduplicate(records)
     if not records:
         raise SourceUnavailable("ESPN Watch Graph 未返回四台线性频道的节目条目。")
+    return records
+
+
+# USA Network 西部台（usanetwork.west.us）：取自 USA Network 官网
+# usanetwork.com 的节目指南。官网为 ViewLift 应用，页面内嵌的 EPG 源是
+# Gracenote/TMS 的 station airings 接口（`data.tmsapi.com/v1.1/stations/
+# {stationId}/airings`），所用 api_key 为官网页面源码中公开的客户端 key
+#（与 ESPN Watch Graph 的公开 key 同类）。西部台为 station 11208
+# "USA Network (Pacific)"（callSign USAP）：2026-12-04 实测当日 22 档，
+# 与东岸 feed（station 58452）逐档核对为严格 +3 小时的时移版。airings
+# 接口每次最多返回 24 小时，按 UTC 日期逐日拉取。
+USA_WEST_TMS_URL = "https://data.tmsapi.com/v1.1/stations/11208/airings"
+USA_WEST_TMS_API_KEY = "8j7ysahzs7m5qmwns99dtn2r"
+USA_WEST_XMLTV_ID = "usanetwork.west.us"
+USA_WEST_SOURCE_URL = "https://www.usanetwork.com/live?brand=usa"
+
+
+def collect_usa_west(days: int = 7, pause_seconds: float = 0.5) -> list[Programme]:
+    """读取 USA Network 官网 Gracenote 节目单中西部台的排播。
+
+    标题本身为英文，直接发布。接口按 UTC 日期返回当日排播（以开播日期
+    归属，跨午夜节目只出现在开播日），逐日拉取 days 天并去重合并。
+    """
+    if days not in range(1, 8):
+        raise ValueError("USA Network 西部台采集天数必须为 1–7。")
+    session = _session()
+    today = datetime.now(timezone.utc).date()
+    retrieved_at = utc_now_iso()
+    records: list[Programme] = []
+    for day_offset in range(days):
+        schedule_date = today + timedelta(days=day_offset)
+        params = {
+            "startDateTime": schedule_date.strftime("%Y-%m-%dT00:00Z"),
+            "endDateTime": (schedule_date + timedelta(days=1)).strftime("%Y-%m-%dT00:00Z"),
+            "api_key": USA_WEST_TMS_API_KEY,
+        }
+        # 单日接口偶发抖动时每日起 3 次重试，仍失败只跳过当日并记 note，
+        # 其余六日照常发布；全周皆空时才报错（与 ESPN 采集器同款容错）。
+        airings: list[dict] = []
+        last_error: str | None = None
+        for attempt in range(3):
+            try:
+                response = session.get(USA_WEST_TMS_URL, params=params, timeout=30)
+                response.raise_for_status()
+                payload = response.json()
+            except (requests.RequestException, ValueError) as exc:
+                last_error = str(exc)
+                if attempt < 2:
+                    time.sleep(5)
+                continue
+            if not isinstance(payload, list):
+                last_error = "TMS airings 返回非列表。"
+                if attempt < 2:
+                    time.sleep(5)
+                continue
+            airings = payload
+            last_error = None
+            break
+        if last_error is not None:
+            note(f"USA Network 西部台 {schedule_date.isoformat()} 拉取失败，已跳过当日：{last_error}")
+            continue
+        for airing in airings:
+            program = airing.get("program") or {}
+            title = str(program.get("title") or "").strip()
+            if not title:
+                continue
+            try:
+                start = datetime.fromisoformat(str(airing["startTime"]).replace("Z", "+00:00"))
+                stop = datetime.fromisoformat(str(airing["endTime"]).replace("Z", "+00:00"))
+            except (KeyError, TypeError, ValueError):
+                continue
+            if stop <= start:
+                continue
+            episode_title = str(program.get("episodeTitle") or "").strip()
+            sub_title = episode_title if episode_title and episode_title != title else None
+            description = (
+                str(program.get("shortDescription") or program.get("longDescription") or "").strip() or None
+            )
+            genres = program.get("genres") or []
+            category = str(genres[0]).strip() if genres else None
+            image = program.get("preferredImage") or {}
+            image_url = str(image.get("uri") or "").strip() or None
+            records.append(
+                Programme(
+                    provider="usanetwork",
+                    country="US",
+                    timezone="UTC",
+                    channel_id=USA_WEST_XMLTV_ID,
+                    channel_number="",
+                    channel_name="USA Network West",
+                    title=title,
+                    start_at=start.isoformat(),
+                    end_at=stop.isoformat(),
+                    source_url=USA_WEST_SOURCE_URL,
+                    retrieved_at=retrieved_at,
+                    image_url=image_url,
+                    description=description,
+                    category=category,
+                    sub_title=sub_title,
+                )
+            )
+        time.sleep(pause_seconds)
+
+    records = _deduplicate(records)
+    if not records:
+        raise SourceUnavailable("USA Network 官网 Gracenote 节目单未返回西部台的节目条目。")
     return records
 
 
