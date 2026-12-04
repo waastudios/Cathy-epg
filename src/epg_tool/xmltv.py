@@ -129,7 +129,10 @@ def _xmltv_channel_id(record: Programme) -> str:
         # channel_id 即用户指定 tvg-id（GolazoNet.us）
         return record.channel_id
     if record.provider == "sling":
-        # channel_id 即用户指定 tvg-id（usanetwork.us）
+        # channel_id 即用户指定 tvg-id（usanetwork.east.us）
+        return record.channel_id
+    if record.provider == "usanetwork":
+        # channel_id 即用户指定 tvg-id（usanetwork.west.us）
         return record.channel_id
     if record.provider == "espn":
         # channel_id 即用户指定 tvg-id（ESPN.us、ESPN2.us、ESPNEWS.us、ESPNU.us）
