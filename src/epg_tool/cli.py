@@ -31,6 +31,7 @@ from .sources import (
     collect_pluto_tv,
     collect_epgshare,
     collect_sling,
+    collect_usa_west,
     collect_sbb_eurosport,
     collect_telus_tvplus,
     collect_virgin_uk_ultra,
@@ -109,6 +110,9 @@ def _collect(args: argparse.Namespace) -> int:
         # ESPN 官方 Watch Graph：ESPN、ESPN2、ESPNEWS、ESPNU 四台线性频道，
         # 标题本身为英文；按 UTC 日期逐日拉取。
         ("espn", lambda: collect_espn(args.days)),
+        # USA Network 官网 Gracenote 节目单：USA Network 西部台
+        #（usanetwork.west.us），标题本身为英文；按 UTC 日期逐日拉取。
+        ("usanetwork", lambda: collect_usa_west(args.days)),
     )
     for provider, collector in collectors:
         try:
@@ -154,6 +158,7 @@ def _collect(args: argparse.Namespace) -> int:
             "epgshare": ZoneInfo("UTC"),
             "sling": ZoneInfo("UTC"),
             "espn": ZoneInfo("UTC"),
+            "usanetwork": ZoneInfo("UTC"),
         }
 
         def local_date(row: Programme, zone: ZoneInfo):
