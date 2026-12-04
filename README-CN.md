@@ -49,7 +49,8 @@ https://raw.githubusercontent.com/waastudios/Cathy-epg/master/data/epg.xml.gz
 | 美国 | CBS Sports Golazo Network | [Pluto TV 指南](https://pluto.tv/us/live-tv/golazo-network) |
 | 美国 | NBC Sports 湾区、波士顿、费城与加州，Tennis Channel 与 Universo | [EPGShare 美国节目文件](https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz) |
 | 美国 | Telemundo 51（迈阿密）、NBC 4 纽约、NBC 4 洛杉矶与 NBC Bay Area（湾区） | [EPGShare 美国地方台节目文件](https://epgshare01.online/epgshare01/epg_ripper_US_LOCALS1.xml.gz) |
-| 美国 | USA Network | [Sling TV](https://www.sling.com/) |
+| 美国 | USA Network 东部台 | [Sling TV](https://www.sling.com/) |
+| 美国 | USA Network 西部台 | [USA Network](https://www.usanetwork.com/) |
 | 美国 | ESPN、ESPN2、ESPNEWS、ESPNU | [ESPN Watch 节目表](https://www.espn.com/watch/schedule) |
 
 ### 德国 Sky 与 MagentaTV
@@ -78,7 +79,7 @@ EE 范围包含 **Sky Mix、Sky Arts、Sky Witness、Sky Atlantic、Sky One、Sk
 
 **Telemundo 51（迈阿密）、NBC 4 纽约（New York）、NBC 4 洛杉矶（Los Angeles）与 NBC Bay Area（旧金山湾区）** 以 `WSCV.us`、`WNBC-NY.us`、`WNBC-LA.us` 与 `KNTV.us` 发布。四台均为地方台，不在 Peacock 匿名官方指南内（该指南只含全国性线性频道），因此与 NBC Sports 四台同样作为本项目官方源原则的一项明确例外，其节目单改用 EPGShare 的 US_LOCALS1 XMLTV 文件；该文件每日更新、约 4 天滚动覆盖。Telemundo 51 的西班牙语标题按分级流水线译为英文发布（无法翻译的标题只跳过当条节目），在 [CHANNELS-CN.md](CHANNELS-CN.md) 中带（T）标记；其余三台的标题本身为英文，直接发布。
 
-**USA Network** 以 `usanetwork.us` 发布，取自 Sling TV 官方 CMS 节目指南（与 Sling TV Kodi 插件同款数据源）：频道清单从 Sling 发布的频道总表动态解析，全国主 feed（USAHD）按 24 小时分窗拉取、7 天滚动覆盖。标题本身为英文，直接发布。
+**USA Network 东部台**以 `usanetwork.east.us` 发布，取自 Sling TV 官方 CMS 节目指南（与 Sling TV Kodi 插件同款数据源）：频道清单从 Sling 发布的频道总表动态解析，全国主 feed（USAHD）按 24 小时分窗拉取、7 天滚动覆盖。**USA Network 西部台**以 `usanetwork.west.us` 发布，取自 USA Network 官网节目指南（Gracenote/TMS station 11208，“USA Network (Pacific)”），按 UTC 日期拉取、7 天滚动覆盖；与东岸 feed 逐档核对为严格 3 小时时移版。标题本身为英文，直接发布。
 
 **愛爾達體育 1–4 台与體育 MAX 1–10 台**以 `elta.101`、`elta.105`、`elta.110`、`elta.115` 与 `elta.540`–`elta.549` 发布，取自 ELTA OTT 官方节目指南。节目表以每天一个静态 JSON 文件的形式发布在愛爾達自家 CDN 上，匿名可取、无需账户；每个文件覆盖当天自前一日 23:30 起的排播，发布窗口为往后 7 天。显示名用官方中文频道名，节目标题为中文，与香港 now TV 频道一样保持原样发布。MAX 台在无赛事直播的时段会发布占位条目，原样收录。
 
@@ -129,6 +130,7 @@ epg preview --day tomorrow --provider allente_se --channel 50048
 
 ## 更新日志
 
+- **2026-12-04** —— 通过 USA Network 官网节目指南（Gracenote/TMS station 11208，“USA Network (Pacific)”）新增 USA Network 西部台（`usanetwork.west.us`），按 UTC 日期拉取、7 天滚动覆盖；已与东岸 feed 逐档核对为严格 3 小时时移版。东岸台 id 由 `usanetwork.us` 改为 `usanetwork.east.us`（Sling TV 数据源不变）。同轮刷新还恢复了 Astro Badminton 2（`astro.816`），此前清单中缺失。总数：198 → 200 台。
 - **2026-11-17** —— 通过 ESPN 官方 Watch Graph API（espn.com/watch/schedule 背后的接口）新增 ESPN、ESPN2、ESPNEWS、ESPNU（`ESPN.us`、`ESPN2.us`、`ESPNEWS.us`、`ESPNU.us`），匿名按 UTC 日期拉取、7 天滚动覆盖。新分区位于 CHANNELS.md 的美国 NBC（EPGShare）与美国 Pluto TV / Peacock 之间。首次全量刷新时接口对 2026-11-21 当日短暂返回 503、数分钟后自行恢复；采集器对每日重试，仍失败时只跳过当日、不丢整周四台。总数：192 → 198 台（同轮刷新还恢复了 Astro 813 与 Travelxp 4K `telus.716`，此前清单中均缺失）。
 - **2026-11-13** —— 通过 ELTA OTT 官方每日节目 JSON（自家 CDN，匿名可取）新增台湾愛爾達 14 条体育频道（`elta.101`、`elta.105`、`elta.110`、`elta.115`、`elta.540`–`elta.549`）。显示名用官方中文频道名，中文节目标题保持原样发布，与香港 now TV 频道一致；宠物运动台按用户要求不加。新分区位于 CHANNELS.md 的香港 now TV 与德国 Sky Sport 之间。总数：178 → 192 台。
 - **2026-10-29** —— 通过 Virgin Media TV Go 官方指南新增 Premier Sports 1（`virgin_uk.1761`）与 Premier Sports 2（`virgin_uk.1961`）。两台不在 EE TV Player 匿名指南内，因此改走已有的 Virgin Media 来源（逻辑频道号 528／529，HD）；标题本身为英文，直接发布。
