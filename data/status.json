@@ -1,63 +1,54 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2421
+    "records": 2351
   },
   "now_hk": {
     "status": "ok",
-    "records": 3981
+    "records": 4089
   },
   "elta": {
     "status": "ok",
-    "records": 808
+    "records": 807
   },
   "allente_se": {
     "status": "ok",
-    "records": 803
+    "records": 810
   },
   "allente_no": {
     "status": "ok",
-    "records": 702
+    "records": 687
   },
   "ee_uk": {
     "status": "ok",
-    "records": 7135,
+    "records": 7106,
     "notes": [
-      "tvguide.co.uk 采集 6908 条（6908 去重），其中有图 6862 条。"
+      "tvguide.co.uk 采集 6889 条（6889 去重），其中有图 6824 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1387,
+    "records": 1398,
     "notes": [
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'WTA 500: M. Andreeva - V. Mboko (CAN), Adelaide International in Adelaide (AUS), Finale'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'WTA 500: L. Fernandez (CAN) - T. Gibson (AUS), Singapore Tennis Open in Singapore, Finale'"
     ]
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 87
+    "records": 91
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 198
+    "records": 191
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 358
+    "records": 357
   },
   "player_pl": {
     "status": "ok",
-    "records": 718,
+    "records": 730,
     "notes": [
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
@@ -86,14 +77,14 @@
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 114,
+    "records": 113,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1071,
+    "records": 1063,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -116,8 +107,10 @@
     "records": 40
   },
   "pluto_tv": {
-    "status": "ok",
-    "records": 17
+    "status": "stale",
+    "records": 17,
+    "message": "Pluto TV 指南未包含 Golazo Network 频道。",
+    "fallback": "previous_snapshot"
   },
   "epgshare": {
     "status": "ok",
@@ -129,7 +122,7 @@
   },
   "espn": {
     "status": "ok",
-    "records": 576
+    "records": 572
   },
   "usanetwork": {
     "status": "ok",
@@ -138,10 +131,10 @@
   "xmltv": {
     "status": "ok",
     "channels": 199,
-    "programmes": 21794,
+    "programmes": 21800,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-08T06:27:40Z",
-  "total_records": 21794
+  "generated_at": "2026-12-09T04:05:56Z",
+  "total_records": 21800
 }
