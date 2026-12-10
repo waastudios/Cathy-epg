@@ -2,7 +2,7 @@
 
 This inventory is generated directly from the currently published `data/epg.xml`. Every row is an actual XMLTV `<channel>` node: **tvg-id** is `channel/@id` and **tvg-name** is `display-name`.
 
-The current XMLTV output contains **199 channels**.
+The current XMLTV output contains **198 channels**.
 
 > **Note:** `(T)` means **Translated**. The channel's schedule originates in a non-English market and programme titles are translated into English before publication. This marker appears **only in this inventory**; it is never written to `data/epg.xml`, `data/epg.xml.gz`, or the programme snapshot. XMLTV `display-name` values remain the official provider names.
 
@@ -136,7 +136,6 @@ The current XMLTV output contains **199 channels**.
 | `ee_uk.421` | Sky Sports Football |
 | `ee_uk.422` | Sky Sports Cricket |
 | `ee_uk.423` | Sky Sports Golf |
-| `ee_uk.424` | Sky Sports F1 |
 | `ee_uk.425` | Sky Sports Tennis |
 | `ee_uk.426` | Sky Sports NFL |
 | `ee_uk.427` | Sky Sports + |
