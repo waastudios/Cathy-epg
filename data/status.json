@@ -1,61 +1,51 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2440
+    "records": 2423
   },
   "now_hk": {
     "status": "ok",
-    "records": 3978
+    "records": 3890
   },
   "elta": {
     "status": "ok",
-    "records": 793
+    "records": 771
   },
   "allente_se": {
     "status": "ok",
-    "records": 823
+    "records": 826
   },
   "allente_no": {
     "status": "ok",
-    "records": 687
+    "records": 683
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6918,
+    "records": 6909,
     "notes": [
-      "tvguide.co.uk 采集 6710 条（6710 去重），其中有图 6655 条。"
+      "tvguide.co.uk 采集 6699 条（6699 去重），其中有图 6646 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1445
+    "records": 1450
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 98
+    "records": 103
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 207
+    "records": 225
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 355
+    "records": 370
   },
   "player_pl": {
     "status": "ok",
-    "records": 726,
+    "records": 737,
     "notes": [
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie kobiet: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
@@ -63,19 +53,20 @@
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Skoki narciarskie: Zawody Pucharu Świata w Wiśle'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
-      "Player.pl Eurosport 4 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'"
+      "Player.pl Eurosport 4 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 103,
+    "records": 102,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1076,
+    "records": 1080,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -95,23 +86,23 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 39
+    "records": 45
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 14
+    "records": 18
   },
   "epgshare": {
     "status": "ok",
-    "records": 1059
+    "records": 1067
   },
   "sling": {
     "status": "ok",
-    "records": 156
+    "records": 158
   },
   "espn": {
     "status": "ok",
-    "records": 568
+    "records": 557
   },
   "usanetwork": {
     "status": "ok",
@@ -120,10 +111,10 @@
   "xmltv": {
     "status": "ok",
     "channels": 198,
-    "programmes": 21640,
+    "programmes": 21569,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-10T08:07:40Z",
-  "total_records": 21640
+  "generated_at": "2026-12-11T09:37:38Z",
+  "total_records": 21569
 }
