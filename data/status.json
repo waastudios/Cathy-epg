@@ -1,29 +1,29 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2418
+    "records": 2405
   },
   "now_hk": {
     "status": "ok",
-    "records": 3858
+    "records": 3888
   },
   "elta": {
     "status": "ok",
-    "records": 767
+    "records": 755
   },
   "allente_se": {
     "status": "ok",
-    "records": 808
+    "records": 815
   },
   "allente_no": {
     "status": "ok",
-    "records": 704
+    "records": 717
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6874,
+    "records": 6837,
     "notes": [
-      "tvguide.co.uk 采集 6673 条（6673 去重），其中有图 6616 条。"
+      "tvguide.co.uk 采集 6623 条（6623 去重），其中有图 6564 条。"
     ]
   },
   "sky_de": {
@@ -32,35 +32,37 @@
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 107
+    "records": 116
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 233
+    "records": 235
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 377
+    "records": 388
   },
   "player_pl": {
     "status": "ok",
-    "records": 744,
+    "records": 740,
     "notes": [
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 4 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'"
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 105,
+    "records": 109,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1065,
+    "records": 1046,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -80,35 +82,35 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 43
+    "records": 42
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 18
+    "records": 19
   },
   "epgshare": {
     "status": "ok",
-    "records": 1051
+    "records": 1048
   },
   "sling": {
     "status": "ok",
-    "records": 162
+    "records": 165
   },
   "espn": {
     "status": "ok",
-    "records": 563
+    "records": 556
   },
   "usanetwork": {
     "status": "ok",
-    "records": 160
+    "records": 162
   },
   "xmltv": {
     "status": "ok",
     "channels": 197,
-    "programmes": 21484,
+    "programmes": 21470,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-12T10:08:11Z",
-  "total_records": 21484
+  "generated_at": "2026-12-13T07:56:01Z",
+  "total_records": 21470
 }
