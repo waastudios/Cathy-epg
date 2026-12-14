@@ -2215,7 +2215,7 @@ def _deduplicate(records: list[Programme]) -> list[Programme]:
 
 
 # Player.pl 是波兰 TVN 集团的官方流媒体平台；其 playerapi 直播节目接口
-# 匿名可访问、无视地域限制。以下为用户指定的 5 个体育频道及其 live ID。
+# 匿名可访问、无视地域限制。以下为用户指定的 7 个体育频道及其 live ID。
 PLAYER_PL_GUIDE = "https://player.pl/"
 PLAYER_PL_API = "https://player.pl/playerapi"
 # live ID -> (XMLTV ID, 展示名)
@@ -2225,6 +2225,8 @@ PLAYER_PL_CHANNELS: dict[int, tuple[str, str]] = {
     4890061: ("eurosport3.pl", "Eurosport 3"),
     4890062: ("eurosport4.pl", "Eurosport 4"),
     57594: ("ElevenSp.1", "Eleven Sports 1"),
+    57603: ("ElevenSp.2", "Eleven Sports 2"),
+    57605: ("ElevenSp.3", "Eleven Sports 3"),
 }
 
 
@@ -2435,7 +2437,7 @@ def _player_pl_epg_request(session: requests.Session, live_ids: list[int], since
 
 
 def collect_player_pl(days: int = 7, pause_seconds: float = 0.4) -> list[Programme]:
-    """读取 Player.pl 匿名公开的 Eurosport 1–4 与 Eleven Sports 1 节目表。
+    """读取 Player.pl 匿名公开的 Eurosport 1–4 与 Eleven Sports 1–3 节目表。
 
     接口按单日时间窗返回数据；波兰语标题经三级流水线（精确映射→翻译记忆→
     在线 Google/MyMemory）转为英文，单条无法翻译只跳过该节目并记入 notes。

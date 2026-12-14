@@ -72,6 +72,8 @@ _PLAYER_PL_XMLTV_IDS = {
     "eurosport3.pl": "eurosport3.pl",
     "eurosport4.pl": "eurosport4.pl",
     "ElevenSp.1": "ElevenSp.1",
+    "ElevenSp.2": "ElevenSp.2",
+    "ElevenSp.3": "ElevenSp.3",
 }
 # 用户指定：NOW TV 的 ViuTV（099）与 ViuTVsix（096）使用固定 tvg-id，
 # 而非默认的 now_hk.<频道号> 形式。

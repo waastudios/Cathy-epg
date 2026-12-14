@@ -42,7 +42,7 @@ https://raw.githubusercontent.com/waastudios/Cathy-epg/master/data/epg.xml.gz
 | 英国 | Sky Sports Ultra HD 1、Sky Sports Ultra HD 2、Premier Sports 1、Premier Sports 2 | [Virgin Media TV Go Guide](https://virgintvgo.virginmedia.com/en/epg/initial) |
 | 罗马尼亚 | Digi 4K | [Digi 4K](https://www.digi4k.ro/) |
 | 塞尔维亚 | Eurosport 1、Eurosport 2 与 Eurosport 4K | [SBB / EON 公开 EPG](https://epg.sbb.rs/) |
-| 波兰 | Eurosport 1–4 与 Eleven Sports 1（标题已译为英文） | [Player.pl](https://player.pl/) 公开 EPG 接口 |
+| 波兰 | Eurosport 1–4 与 Eleven Sports 1–3（标题已译为英文） | [Player.pl](https://player.pl/) 公开 EPG 接口 |
 | 法国 | CANAL+ 主频道与 CANAL+ FOOT（标题已译为英文） | [Canal+ 官方 EPG 接口](https://www.canalplus.com/programme-tv/) |
 | 加拿大 | 爱自然（Love Nature）、Travelxp 4K 与 TSN 1–5 | [TELUS TV+ 节目指南](https://telustvplus.com/#/guide) |
 | 美国 | Tennis Channel 2 | [Peacock 频道指南](https://www.peacocktv.com/channels/tennis-channel-2/8969135442586836117) |
@@ -85,7 +85,7 @@ EE 范围包含 **Sky Mix、Sky Arts、Sky Witness、Sky Atlantic、Sky One、Sk
 
 ### 波兰 Player.pl
 
-**Eurosport 1、Eurosport 2、Eurosport 3、Eurosport 4 与 Eleven Sports 1** 均通过波兰 TVN Player.pl 的匿名公开 EPG 接口发布。用户指定的 XMLTV ID 为 `eurosport1.pl`、`eurosport2.pl`、`eurosport3.pl`、`eurosport4.pl` 与 `ElevenSp.1`。每条原始波兰语标题均通过下文的分级流水线转换成英文（波兰语体育术语精确映射 → 翻译记忆 → 在线服务）；无法翻译的标题只会跳过当条节目，不会导致整个 Player.pl 来源失败。在 [CHANNELS-CN.md](CHANNELS-CN.md) 中这五个频道带有（T）标记，表示节目单已翻译为英文。
+**Eurosport 1、Eurosport 2、Eurosport 3、Eurosport 4 与 Eleven Sports 1–3** 均通过波兰 TVN Player.pl 的匿名公开 EPG 接口发布。用户指定的 XMLTV ID 为 `eurosport1.pl`、`eurosport2.pl`、`eurosport3.pl`、`eurosport4.pl`、`ElevenSp.1`、`ElevenSp.2` 与 `ElevenSp.3`。每条原始波兰语标题均通过下文的分级流水线转换成英文（波兰语体育术语精确映射 → 翻译记忆 → 在线服务）；无法翻译的标题只会跳过当条节目，不会导致整个 Player.pl 来源失败。在 [CHANNELS-CN.md](CHANNELS-CN.md) 中这七个频道带有（T）标记，表示节目单已翻译为英文。
 
 ### 法国 Canal+ 官方接口
 
@@ -130,6 +130,7 @@ epg preview --day tomorrow --provider allente_se --channel 50048
 
 ## 更新日志
 
+- **2026-12-14** —— 新增 Eleven Sports 2（`ElevenSp.2`）与 Eleven Sports 3（`ElevenSp.3`），与 Eleven Sports 1 同源（Player.pl 公开 EPG 接口，live ID 57603 与 57605，已对 Player.pl 官方频道目录核实）。波兰语标题走同一翻译流水线，频道清单中以（T）标记。
 - **2026-12-14** —— 修复 Sky Sports F1（`ee_uk.424`）在 Sky 季节性改名 Sky Sports Darts（每年 12 月 PDC 飞镖世锦赛期间）时整台掉出节目单的问题。tvguide.co.uk 采集器现同时认 `Sky Sports F1 HD` 与 `Sky Sports Darts HD` 两个标题（均映射到 424）；发布频道名全年保持 Sky Sports F1 不变。已实测：Darts 标题下两天采回 45 档节目。
 - **2026-12-04** —— 通过 USA Network 官网节目指南（Gracenote/TMS station 11208，“USA Network (Pacific)”）新增 USA Network 西部台（`usanetwork.west.us`），按 UTC 日期拉取、7 天滚动覆盖；已与东岸 feed 逐档核对为严格 3 小时时移版。东岸台 id 由 `usanetwork.us` 改为 `usanetwork.east.us`（Sling TV 数据源不变）。同轮刷新还恢复了 Astro Badminton 2（`astro.816`），此前清单中缺失。总数：198 → 200 台。
 - **2026-11-17** —— 通过 ESPN 官方 Watch Graph API（espn.com/watch/schedule 背后的接口）新增 ESPN、ESPN2、ESPNEWS、ESPNU（`ESPN.us`、`ESPN2.us`、`ESPNEWS.us`、`ESPNU.us`），匿名按 UTC 日期拉取、7 天滚动覆盖。新分区位于 CHANNELS.md 的美国 NBC（EPGShare）与美国 Pluto TV / Peacock 之间。首次全量刷新时接口对 2026-11-21 当日短暂返回 503、数分钟后自行恢复；采集器对每日重试，仍失败时只跳过当日、不丢整周四台。总数：192 → 198 台（同轮刷新还恢复了 Astro 813 与 Travelxp 4K `telus.716`，此前清单中均缺失）。

@@ -50,7 +50,7 @@ SECTIONS: list[tuple[str, str, str, bool]] = [
     ("eurosport2.pl", "🇵🇱 Poland Player.pl", "🇵🇱波兰 Player.pl", True),
     ("eurosport3.pl", "🇵🇱 Poland Player.pl", "🇵🇱波兰 Player.pl", True),
     ("eurosport4.pl", "🇵🇱 Poland Player.pl", "🇵🇱波兰 Player.pl", True),
-    ("ElevenSp.1", "🇵🇱 Poland Player.pl", "🇵🇱波兰 Player.pl", True),
+    ("ElevenSp.", "🇵🇱 Poland Player.pl", "🇵🇱波兰 Player.pl", True),
     ("telus.", "🇨🇦 Canada Telus TV+", "🇨🇦加拿大 Telus TV+", False),
     ("ESPN", "🇺🇸 USA ESPN", "🇺🇸美国ESPN", False),
     ("TC.us", "🇺🇸 USA Pluto TV / Peacock", "🇺🇸美国Pluto TV / Peacock", False),
