@@ -84,7 +84,7 @@ def _collect(args: argparse.Namespace) -> int:
         # SBB Public EPG 一次认证后统一采集 Eurosport 1、2 和 4K。
         ("sbb_rs", lambda: collect_sbb_eurosport(args.days)),
         ("virgin_uk", lambda: collect_virgin_uk_ultra(args.days)),
-        # Player.pl 匿名公开 EPG：Eurosport 1–4 与 Eleven Sports 1–3，波兰语标题译为英文。
+        # Player.pl 匿名公开 EPG：Eurosport 1–4 与 Eleven Sports 1–4，波兰语标题译为英文。
         ("player_pl", lambda: collect_player_pl(args.days)),
         # 法国 Canal+ 官方 API：CANAL+ 主频道与 CANAL+ FOOT，法语标题译为英文。
         ("canalplus_fr", lambda: collect_canalplus_fr(args.days)),

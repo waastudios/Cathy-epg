@@ -42,7 +42,7 @@ Every XMLTV `display-name` is the provider’s official channel name unless an e
 | United Kingdom | Sky Sports Ultra HD 1 and 2, Premier Sports 1 and 2 | [Virgin Media TV Go Guide](https://virgintvgo.virginmedia.com/en/epg/initial) |
 | Romania | Digi 4K | [Digi 4K](https://www.digi4k.ro/) |
 | Serbia | Eurosport 1, Eurosport 2 and Eurosport 4K | [SBB / EON Public EPG](https://epg.sbb.rs/) |
-| Poland | Eurosport 1–4 and Eleven Sports 1–3 (titles translated to English) | [Player.pl](https://player.pl/) public EPG API |
+| Poland | Eurosport 1–4 and Eleven Sports 1–4 (titles translated to English) | [Player.pl](https://player.pl/) public EPG API |
 | France | CANAL+ main channel and CANAL+ FOOT (titles translated to English) | [Canal+ official EPG API](https://www.canalplus.com/programme-tv/) |
 | Canada | Love Nature, Travelxp 4K and TSN 1–5 | [TELUS TV+ guide](https://telustvplus.com/#/guide) |
 | United States | Tennis Channel 2 | [Peacock channel guide](https://www.peacocktv.com/channels/tennis-channel-2/8969135442586836117) |
@@ -85,7 +85,7 @@ The EE scope includes **Sky Mix, Sky Arts, Sky Witness, Sky Atlantic, Sky One, S
 
 ### Poland via Player.pl
 
-**Eurosport 1, Eurosport 2, Eurosport 3, Eurosport 4 and Eleven Sports 1–3** are published from Poland’s TVN Player.pl anonymous public EPG API. The user-designated XMLTV IDs are `eurosport1.pl`, `eurosport2.pl`, `eurosport3.pl`, `eurosport4.pl`, `ElevenSp.1`, `ElevenSp.2` and `ElevenSp.3`. Each Polish source title is converted to English through the tiered pipeline described below (curated Polish sports-term mapping, then the translation memory, then online services); a title that cannot be translated skips that single programme instead of failing the Player.pl source. In [CHANNELS.md](CHANNELS.md) these seven channels carry a (T) mark to indicate their guides are translated into English.
+**Eurosport 1, Eurosport 2, Eurosport 3, Eurosport 4 and Eleven Sports 1–4** are published from Poland’s TVN Player.pl anonymous public EPG API. The user-designated XMLTV IDs are `eurosport1.pl`, `eurosport2.pl`, `eurosport3.pl`, `eurosport4.pl`, `ElevenSp.1`, `ElevenSp.2`, `ElevenSp.3` and `ElevenSp.4`. Each Polish source title is converted to English through the tiered pipeline described below (curated Polish sports-term mapping, then the translation memory, then online services); a title that cannot be translated skips that single programme instead of failing the Player.pl source. In [CHANNELS.md](CHANNELS.md) these eight channels carry a (T) mark to indicate their guides are translated into English.
 
 ### France via the official Canal+ API
 
@@ -130,7 +130,7 @@ For Serbia’s SBB Eurosport schedules, titles are converted during collection u
 
 ## Changelog
 
-- **2026-12-14** — Added Eleven Sports 2 (`ElevenSp.2`) and Eleven Sports 3 (`ElevenSp.3`) from the same Player.pl public EPG API as Eleven Sports 1 (live IDs 57603 and 57605, confirmed against Player.pl’s own channel list). Polish titles go through the same translation pipeline and carry the (T) mark in CHANNELS.md.
+- **2026-12-14** — Added Eleven Sports 2 (`ElevenSp.2`), Eleven Sports 3 (`ElevenSp.3`) and Eleven Sports 4 (`ElevenSp.4`) from the same Player.pl public EPG API as Eleven Sports 1 (live IDs 57603, 57605 and 113229, confirmed against Player.pl’s own channel list). Polish titles go through the same translation pipeline and carry the (T) mark in CHANNELS.md.
 - **2026-12-14** — Fixed Sky Sports F1 (`ee_uk.424`) dropping out of the guide during Sky’s seasonal rename to Sky Sports Darts (PDC World Darts Championship, every December). The tvguide.co.uk collector now accepts both “Sky Sports F1 HD” and “Sky Sports Darts HD” as titles for channel 424; the published channel name stays Sky Sports F1 year-round. Verified live: 45 programmes over two days collected under the Darts title.
 - **2026-12-04** — Added USA Network West (`usanetwork.west.us`) from USA Network’s own website guide (Gracenote/TMS station 11208, “USA Network (Pacific)”), queried by UTC date with seven days of rolling coverage; verified against the Eastern feed as an exact three-hour timeshift. The Eastern feed’s ID is renamed from `usanetwork.us` to `usanetwork.east.us` (Sling TV source unchanged). The same refresh also restored Astro Badminton 2 (`astro.816`), absent from the previous inventory. Total: 198 → 200 channels.
 - **2026-11-17** — Added ESPN, ESPN2, ESPNEWS and ESPNU (`ESPN.us`, `ESPN2.us`, `ESPNEWS.us`, `ESPNU.us`) from ESPN's official Watch Graph API (the backend behind espn.com/watch/schedule), queried anonymously by UTC date with seven days of rolling coverage. The new section sits between USA NBC (EPGShare) and USA Pluto TV / Peacock in CHANNELS.md. The endpoint briefly returned 503 for 2026-11-21 during the first full refresh and recovered within minutes; the collector retries each day and skips a day that still fails instead of dropping all four channels. Total: 192 → 198 channels (the same refresh also restored Astro 813 and Travelxp 4K `telus.716`, both absent from the previous inventory).
