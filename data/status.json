@@ -1,15 +1,15 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2450
+    "records": 2091
   },
   "now_hk": {
     "status": "ok",
-    "records": 3738
+    "records": 3678
   },
   "elta": {
     "status": "ok",
-    "records": 747
+    "records": 753
   },
   "allente_se": {
     "status": "ok",
@@ -44,9 +44,13 @@
   },
   "player_pl": {
     "status": "ok",
-    "records": 745,
+    "records": 1174,
     "notes": [
+      "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
+      "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
+      "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
+      "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'"
@@ -81,11 +85,11 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 43
+    "records": 44
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 19
+    "records": 20
   },
   "epgshare": {
     "status": "ok",
@@ -105,11 +109,11 @@
   },
   "xmltv": {
     "status": "ok",
-    "channels": 198,
-    "programmes": 21817,
+    "channels": 201,
+    "programmes": 21835,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-14T14:10:58Z",
-  "total_records": 21817
+  "generated_at": "2026-12-14T16:09:35Z",
+  "total_records": 21835
 }
