@@ -1,29 +1,29 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2388
+    "records": 2450
   },
   "now_hk": {
     "status": "ok",
-    "records": 3911
+    "records": 3738
   },
   "elta": {
     "status": "ok",
-    "records": 749
+    "records": 747
   },
   "allente_se": {
     "status": "ok",
-    "records": 830
+    "records": 978
   },
   "allente_no": {
     "status": "ok",
-    "records": 714
+    "records": 838
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6821,
+    "records": 6971,
     "notes": [
-      "tvguide.co.uk 采集 6620 条（6620 去重），其中有图 6562 条。"
+      "tvguide.co.uk 采集 6770 条（6770 去重），其中有图 6712 条。"
     ]
   },
   "sky_de": {
@@ -32,7 +32,7 @@
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 117
+    "records": 134
   },
   "sbb_rs": {
     "status": "ok",
@@ -81,11 +81,11 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 44
+    "records": 43
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 18
+    "records": 19
   },
   "epgshare": {
     "status": "ok",
@@ -105,11 +105,11 @@
   },
   "xmltv": {
     "status": "ok",
-    "channels": 197,
-    "programmes": 21491,
+    "channels": 198,
+    "programmes": 21817,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-14T08:30:06Z",
-  "total_records": 21491
+  "generated_at": "2026-12-14T14:10:58Z",
+  "total_records": 21817
 }
