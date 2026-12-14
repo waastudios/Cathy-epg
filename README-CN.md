@@ -130,6 +130,7 @@ epg preview --day tomorrow --provider allente_se --channel 50048
 
 ## 更新日志
 
+- **2026-12-14** —— 修复 Sky Sports F1（`ee_uk.424`）在 Sky 季节性改名 Sky Sports Darts（每年 12 月 PDC 飞镖世锦赛期间）时整台掉出节目单的问题。tvguide.co.uk 采集器现同时认 `Sky Sports F1 HD` 与 `Sky Sports Darts HD` 两个标题（均映射到 424）；发布频道名全年保持 Sky Sports F1 不变。已实测：Darts 标题下两天采回 45 档节目。
 - **2026-12-04** —— 通过 USA Network 官网节目指南（Gracenote/TMS station 11208，“USA Network (Pacific)”）新增 USA Network 西部台（`usanetwork.west.us`），按 UTC 日期拉取、7 天滚动覆盖；已与东岸 feed 逐档核对为严格 3 小时时移版。东岸台 id 由 `usanetwork.us` 改为 `usanetwork.east.us`（Sling TV 数据源不变）。同轮刷新还恢复了 Astro Badminton 2（`astro.816`），此前清单中缺失。总数：198 → 200 台。
 - **2026-11-17** —— 通过 ESPN 官方 Watch Graph API（espn.com/watch/schedule 背后的接口）新增 ESPN、ESPN2、ESPNEWS、ESPNU（`ESPN.us`、`ESPN2.us`、`ESPNEWS.us`、`ESPNU.us`），匿名按 UTC 日期拉取、7 天滚动覆盖。新分区位于 CHANNELS.md 的美国 NBC（EPGShare）与美国 Pluto TV / Peacock 之间。首次全量刷新时接口对 2026-11-21 当日短暂返回 503、数分钟后自行恢复；采集器对每日重试，仍失败时只跳过当日、不丢整周四台。总数：192 → 198 台（同轮刷新还恢复了 Astro 813 与 Travelxp 4K `telus.716`，此前清单中均缺失）。
 - **2026-11-13** —— 通过 ELTA OTT 官方每日节目 JSON（自家 CDN，匿名可取）新增台湾愛爾達 14 条体育频道（`elta.101`、`elta.105`、`elta.110`、`elta.115`、`elta.540`–`elta.549`）。显示名用官方中文频道名，中文节目标题保持原样发布，与香港 now TV 频道一致；宠物运动台按用户要求不加。新分区位于 CHANNELS.md 的香港 now TV 与德国 Sky Sport 之间。总数：178 → 192 台。

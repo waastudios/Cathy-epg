@@ -140,6 +140,12 @@ TVGUIDE_UK_EE_CHANNELS: dict[str, str] = {
     "353": "Sky History",
     "354": "Sky Nature",
 }
+# tvguide.co.uk 频道标题别名 -> EE 频道号。Sky Sports F1 每年 12 月 PDC 飞镖世锦赛
+# 期间临时改名为 Sky Sports Darts，tvguide 标题随之变化；两个标题都映射到 424，
+# XMLTV 频道名仍为 Sky Sports F1（取自 EE_UK_CHANNELS），不随季节改名。
+TVGUIDE_UK_EE_CHANNEL_ALIASES: dict[str, str] = {
+    "Sky Sports Darts HD": "424",
+}
 # 以下映射来自 EE TV Player 匿名公开的线性频道目录；保留用户指定的 TNT Sports SD/UHD 主频道。
 # 同一节目流的 HD、+1、字幕／音频描述镜像明确排除，防止跨馈源重复频道。
 EE_UK_CHANNELS: tuple[tuple[str, str, str], ...] = (
@@ -1035,7 +1041,9 @@ def collect_tvguide_uk(days: int = 7, pause_seconds: float = 0.25) -> list[Progr
     zone = ZoneInfo("Europe/London")
     today = datetime.now(zone).date()
     retrieved_at = utc_now_iso()
-    wanted = set(TVGUIDE_UK_EE_CHANNELS.values())
+    # tvguide 标题 -> EE 频道号，含季节改名别名（如 Sky Sports Darts HD -> 424）
+    title_to_number = {title: num for num, title in TVGUIDE_UK_EE_CHANNELS.items()}
+    title_to_number.update(TVGUIDE_UK_EE_CHANNEL_ALIASES)
     ee_names = {num: name for num, name, _ in EE_UK_CHANNELS}
     records: list[Programme] = []
     seen: set[str] = set()
@@ -1059,12 +1067,13 @@ def collect_tvguide_uk(days: int = 7, pause_seconds: float = 0.25) -> list[Progr
             if not isinstance(payload, list):
                 raise SourceUnavailable("tvguide.co.uk listings 响应不是频道列表。")
             for channel in payload:
-                if not isinstance(channel, dict) or channel.get("title") not in wanted:
+                if not isinstance(channel, dict):
                     continue
-                tv_title = channel["title"]
                 # 反查 EE 频道号与频道名，保持 XMLTV 频道标识不变
-                ee_number = next(num for num, t in TVGUIDE_UK_EE_CHANNELS.items() if t == tv_title)
-                channel_name = ee_names.get(ee_number, tv_title)
+                ee_number = title_to_number.get(channel.get("title"))
+                if ee_number is None:
+                    continue
+                channel_name = ee_names.get(ee_number, channel["title"])
                 for item in channel.get("schedules", []):
                     if not isinstance(item, dict):
                         continue
