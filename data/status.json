@@ -1,71 +1,74 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2091
+    "records": 2379
   },
   "now_hk": {
     "status": "ok",
-    "records": 3678
+    "records": 3723
   },
   "elta": {
     "status": "ok",
-    "records": 753
+    "records": 759
   },
   "allente_se": {
     "status": "ok",
-    "records": 978
+    "records": 839
   },
   "allente_no": {
     "status": "ok",
-    "records": 838
+    "records": 721
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6971,
+    "records": 6906,
     "notes": [
-      "tvguide.co.uk 采集 6770 条（6770 去重），其中有图 6712 条。"
+      "tvguide.co.uk 采集 6703 条（6703 去重），其中有图 6646 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1456
+    "records": 1470
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 134
+    "records": 132
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 226
+    "records": 224,
+    "notes": [
+      "SBB Eurosport 2 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'"
+    ]
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 393
+    "records": 387
   },
   "player_pl": {
     "status": "ok",
-    "records": 1174,
+    "records": 1176,
     "notes": [
-      "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
       "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'"
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
+      "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 112,
+    "records": 110,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1031,
+    "records": 1017,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -85,7 +88,7 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 44
+    "records": 42
   },
   "pluto_tv": {
     "status": "ok",
@@ -93,7 +96,7 @@
   },
   "epgshare": {
     "status": "ok",
-    "records": 1061
+    "records": 1055
   },
   "sling": {
     "status": "ok",
@@ -101,7 +104,7 @@
   },
   "espn": {
     "status": "ok",
-    "records": 544
+    "records": 545
   },
   "usanetwork": {
     "status": "ok",
@@ -110,10 +113,10 @@
   "xmltv": {
     "status": "ok",
     "channels": 201,
-    "programmes": 21835,
+    "programmes": 21836,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-14T16:09:35Z",
-  "total_records": 21835
+  "generated_at": "2026-12-15T14:40:03Z",
+  "total_records": 21836
 }
