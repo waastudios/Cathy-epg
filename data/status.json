@@ -1,15 +1,15 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2328
+    "records": 2476
   },
   "now_hk": {
     "status": "ok",
-    "records": 4057
+    "records": 4107
   },
   "elta": {
     "status": "ok",
-    "records": 765
+    "records": 776
   },
   "allente_se": {
     "status": "ok",
@@ -21,14 +21,14 @@
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6868,
+    "records": 6872,
     "notes": [
-      "tvguide.co.uk 采集 6654 条（6654 去重），其中有图 6599 条。"
+      "tvguide.co.uk 采集 6669 条（6669 去重），其中有图 6617 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1437
+    "records": 1438
   },
   "digi4k_ro": {
     "status": "ok",
@@ -36,7 +36,7 @@
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 219,
+    "records": 224,
     "notes": [
       "SBB Eurosport 2 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'"
     ]
@@ -47,7 +47,7 @@
   },
   "player_pl": {
     "status": "ok",
-    "records": 1202,
+    "records": 1198,
     "notes": [
       "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
@@ -67,14 +67,14 @@
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 113,
+    "records": 107,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 964,
+    "records": 1303,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -87,18 +87,16 @@
       "Telus Travelxp 4K HDR 的频道号为 7619（配置为 716），仍按频道名继续采集。",
       "Telus TSN1 的频道号为 7624（配置为 900），仍按频道名继续采集。",
       "Telus TSN2 的频道号为 7627（配置为 901），仍按频道名继续采集。",
-      "Telus TV+ 频道 telus.716 由 QA 环境补齐（生产环境缺失或不可用）。",
-      "Telus TV+（telus.qa.watchoptiktv.com）EPG 拉取失败：Telus TV+（telus.qa.watchoptiktv.com）EPG 拉取失败：Telus TV+ 接口 telus.qa.watchoptiktv.com 返回 HTTP 503。",
-      "Telus TV+ 未返回频道 telus.716 的节目条目。"
+      "Telus TV+ 频道 telus.716 由 QA 环境补齐（生产环境缺失或不可用）。"
     ]
   },
   "peacock": {
     "status": "ok",
-    "records": 40
+    "records": 42
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 21
+    "records": 20
   },
   "epgshare": {
     "status": "ok",
@@ -118,11 +116,11 @@
   },
   "xmltv": {
     "status": "ok",
-    "channels": 201,
-    "programmes": 22005,
+    "channels": 202,
+    "programmes": 22554,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-17T00:49:59Z",
-  "total_records": 22005
+  "generated_at": "2026-12-17T22:45:51Z",
+  "total_records": 22554
 }
