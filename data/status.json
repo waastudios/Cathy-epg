@@ -1,56 +1,51 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2476
+    "records": 2496
   },
   "now_hk": {
     "status": "ok",
-    "records": 4107
+    "records": 4148
   },
   "elta": {
     "status": "ok",
-    "records": 776
+    "records": 780
   },
   "allente_se": {
     "status": "ok",
-    "records": 849
+    "records": 864
   },
   "allente_no": {
     "status": "ok",
-    "records": 702
+    "records": 698
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6872,
+    "records": 6839,
     "notes": [
-      "tvguide.co.uk 采集 6669 条（6669 去重），其中有图 6617 条。"
+      "tvguide.co.uk 采集 6640 条（6640 去重），其中有图 6595 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1438
+    "records": 1404
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 108
+    "records": 107
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 224,
-    "notes": [
-      "SBB Eurosport 2 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'"
-    ]
+    "records": 229
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 382
+    "records": 373
   },
   "player_pl": {
     "status": "ok",
-    "records": 1198,
+    "records": 1211,
     "notes": [
-      "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
       "Player.pl Eleven Sports 2 跳过无法翻译的标题：'Formuła 1: Grand Prix Chin: Skrót sprintu'",
       "Player.pl Eurosport 1 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
@@ -62,19 +57,20 @@
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 107,
+    "records": 116,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1303,
+    "records": 954,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -87,12 +83,14 @@
       "Telus Travelxp 4K HDR 的频道号为 7619（配置为 716），仍按频道名继续采集。",
       "Telus TSN1 的频道号为 7624（配置为 900），仍按频道名继续采集。",
       "Telus TSN2 的频道号为 7627（配置为 901），仍按频道名继续采集。",
-      "Telus TV+ 频道 telus.716 由 QA 环境补齐（生产环境缺失或不可用）。"
+      "Telus TV+ 频道 telus.716 由 QA 环境补齐（生产环境缺失或不可用）。",
+      "Telus TV+（telus.qa.watchoptiktv.com）EPG 拉取失败：Telus TV+（telus.qa.watchoptiktv.com）EPG 拉取失败：Telus TV+ 接口 telus.qa.watchoptiktv.com 返回 HTTP 503。",
+      "Telus TV+ 未返回频道 telus.716 的节目条目。"
     ]
   },
   "peacock": {
     "status": "ok",
-    "records": 42
+    "records": 40
   },
   "pluto_tv": {
     "status": "ok",
@@ -100,27 +98,27 @@
   },
   "epgshare": {
     "status": "ok",
-    "records": 1100
+    "records": 1098
   },
   "sling": {
     "status": "ok",
-    "records": 164
+    "records": 163
   },
   "espn": {
     "status": "ok",
-    "records": 521
+    "records": 510
   },
   "usanetwork": {
     "status": "ok",
-    "records": 165
+    "records": 163
   },
   "xmltv": {
     "status": "ok",
-    "channels": 202,
-    "programmes": 22554,
+    "channels": 201,
+    "programmes": 22213,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-17T22:45:51Z",
-  "total_records": 22554
+  "generated_at": "2026-12-18T22:40:30Z",
+  "total_records": 22213
 }
