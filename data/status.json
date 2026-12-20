@@ -1,56 +1,56 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2466
+    "records": 2437
   },
   "now_hk": {
     "status": "ok",
-    "records": 4209
+    "records": 4283
   },
   "elta": {
     "status": "ok",
-    "records": 776
+    "records": 768
   },
   "allente_se": {
     "status": "ok",
-    "records": 858
+    "records": 851
   },
   "allente_no": {
     "status": "ok",
-    "records": 696
+    "records": 694
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6826,
+    "records": 6744,
     "notes": [
-      "tvguide.co.uk 采集 6628 条（6628 去重），其中有图 6576 条。"
+      "tvguide.co.uk 采集 6605 条（6605 去重），其中有图 6555 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1424
+    "records": 1417
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 126
+    "records": 114
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 232,
+    "records": 246,
     "notes": [
-      "SBB Eurosport 2 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'"
+      "SBB Eurosport 1 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
+      "SBB Eurosport 2 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
+      "SBB Eurosport 4K 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'"
     ]
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 372
+    "records": 380
   },
   "player_pl": {
     "status": "ok",
-    "records": 1213,
+    "records": 1219,
     "notes": [
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Davos - slalom równoległy'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
@@ -65,14 +65,14 @@
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 118,
+    "records": 116,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1288,
+    "records": 1301,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -90,35 +90,35 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 41
+    "records": 44
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 18
+    "records": 21
   },
   "epgshare": {
     "status": "ok",
-    "records": 1093
+    "records": 1081
   },
   "sling": {
     "status": "ok",
-    "records": 167
+    "records": 174
   },
   "espn": {
     "status": "ok",
-    "records": 490
+    "records": 497
   },
   "usanetwork": {
     "status": "ok",
-    "records": 162
+    "records": 166
   },
   "xmltv": {
     "status": "ok",
     "channels": 202,
-    "programmes": 22575,
+    "programmes": 22553,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-19T21:57:36Z",
-  "total_records": 22575
+  "generated_at": "2026-12-20T22:08:42Z",
+  "total_records": 22553
 }
