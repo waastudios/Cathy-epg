@@ -1,42 +1,46 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2456
+    "records": 2445
   },
   "now_hk": {
     "status": "ok",
-    "records": 4247
+    "records": 4323
   },
   "elta": {
     "status": "ok",
-    "records": 764
+    "records": 771
   },
   "allente_se": {
-    "status": "ok",
-    "records": 873
+    "status": "stale",
+    "records": 873,
+    "message": "Allente 官方 EPG 响应中未找到任何预期的 V Sport 体育频道。",
+    "fallback": "previous_snapshot"
   },
   "allente_no": {
-    "status": "ok",
-    "records": 660
+    "status": "stale",
+    "records": 660,
+    "message": "Allente Norway 官方 EPG 响应中未找到预期的 TV Norge、REX、FEM、Eurosport Norge 或 Eurosport 1。",
+    "fallback": "previous_snapshot"
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6703,
+    "records": 6723,
     "notes": [
-      "tvguide.co.uk 采集 6562 条（6562 去重），其中有图 6512 条。"
+      "tvguide.co.uk 采集 6582 条（6582 去重），其中有图 6533 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1423
+    "records": 1438
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 117
+    "records": 119
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 238,
+    "records": 175,
     "notes": [
       "SBB Eurosport 1 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
       "SBB Eurosport 2 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
@@ -45,20 +49,17 @@
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 371
+    "records": 375
   },
   "player_pl": {
     "status": "ok",
-    "records": 1210,
+    "records": 1213,
     "notes": [
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
-      "Player.pl Eurosport 4 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
-      "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
-      "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
       "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Snowboard: Zawody Pucharu Świata w Carezzie - slalom gigant równoległy'",
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'"
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Narciarstwo alpejskie: Zawody Pucharu Świata w Courchevel - Slalom Kobiety, 2. przejazd'"
     ]
   },
   "canalplus_fr": {
@@ -70,7 +71,7 @@
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 964,
+    "records": 1300,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -83,26 +84,24 @@
       "Telus Travelxp 4K HDR 的频道号为 7619（配置为 716），仍按频道名继续采集。",
       "Telus TSN1 的频道号为 7624（配置为 900），仍按频道名继续采集。",
       "Telus TSN2 的频道号为 7627（配置为 901），仍按频道名继续采集。",
-      "Telus TV+ 频道 telus.716 由 QA 环境补齐（生产环境缺失或不可用）。",
-      "Telus TV+（telus.qa.watchoptiktv.com）EPG 拉取失败：Telus TV+（telus.qa.watchoptiktv.com）EPG 拉取失败：Telus TV+ 接口 telus.qa.watchoptiktv.com 返回 HTTP 503。",
-      "Telus TV+ 未返回频道 telus.716 的节目条目。"
+      "Telus TV+ 频道 telus.716 由 QA 环境补齐（生产环境缺失或不可用）。"
     ]
   },
   "peacock": {
     "status": "ok",
-    "records": 45
+    "records": 47
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 23
+    "records": 21
   },
   "epgshare": {
     "status": "ok",
-    "records": 1029
+    "records": 1027
   },
   "sling": {
     "status": "ok",
-    "records": 176
+    "records": 177
   },
   "espn": {
     "status": "ok",
@@ -114,11 +113,11 @@
   },
   "xmltv": {
     "status": "ok",
-    "channels": 201,
-    "programmes": 22096,
+    "channels": 202,
+    "programmes": 22484,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-22T01:12:16Z",
-  "total_records": 22096
+  "generated_at": "2026-12-22T23:46:27Z",
+  "total_records": 22484
 }
