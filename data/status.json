@@ -1,15 +1,15 @@
 {
   "astro": {
     "status": "ok",
-    "records": 2454
+    "records": 2575
   },
   "now_hk": {
     "status": "ok",
-    "records": 4497
+    "records": 4546
   },
   "elta": {
     "status": "ok",
-    "records": 786
+    "records": 795
   },
   "allente_se": {
     "status": "stale",
@@ -25,58 +25,70 @@
   },
   "ee_uk": {
     "status": "ok",
-    "records": 6638,
+    "records": 6699,
     "notes": [
-      "tvguide.co.uk 采集 6485 条（6485 去重），其中有图 6433 条。"
+      "tvguide.co.uk 采集 6541 条（6541 去重），其中有图 6481 条。"
     ]
   },
   "sky_de": {
     "status": "ok",
-    "records": 1486,
+    "records": 1451,
     "notes": [
+      "MagentaTV Sky Germany 201 跳过无法翻译的标题：'Live United Cup: Kroatien - Kasachstan, 1. Tag in Perth (AUS), Day Session'",
+      "MagentaTV Sky Germany 201 跳过无法翻译的标题：'Live United Cup: Polen - Schweiz, 1. Tag in Perth (AUS), Night Session'",
       "MagentaTV Sky Germany 206 跳过无法翻译的标题：'United Cup: B. Bencic (SUI) - I. Swiatek (POL), Finale 2026 in Sydney (AUS), Damen Einzel'",
-      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'United Cup: S. Wawrinka (SUI) - H. Hurkacz (POL), Finale 2026 in Sydney (AUS), Herren Einzel'"
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'United Cup: S. Wawrinka (SUI) - H. Hurkacz (POL), Finale 2026 in Sydney (AUS), Herren Einzel'",
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'United Cup: I. Swiatek / H. Hurkacz (POL) - B. Bencic / S. Wawrinka (SUI), Finale 2026 in Sydney (AUS), Mixed Doubles'",
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'Live United Cup: Kroatien - Kasachstan, 1. Tag in Perth (AUS), Day Session'",
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'Live United Cup: Polen - Schweiz, 1. Tag in Perth (AUS), Night Session'",
+      "MagentaTV Sky Germany 206 跳过无法翻译的标题：'United Cup: Polen - Schweiz, 1. Tag in Perth (AUS), Night Session'"
     ]
   },
   "digi4k_ro": {
     "status": "ok",
-    "records": 120
+    "records": 140
   },
   "sbb_rs": {
     "status": "ok",
-    "records": 169,
+    "records": 160,
     "notes": [
       "SBB Eurosport 1 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
+      "SBB Eurosport 1 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
+      "SBB Eurosport 2 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
+      "SBB Eurosport 4K 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'",
       "SBB Eurosport 4K 跳过无法翻译的标题：'Tadej Pogačar G. O. A. T. Anatomija'"
     ]
   },
   "virgin_uk": {
     "status": "ok",
-    "records": 367
+    "records": 354
   },
   "player_pl": {
     "status": "ok",
-    "records": 1221,
+    "records": 1220,
     "notes": [
-      "Player.pl Eurosport 2 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Narciarstwo alpejskie: Zawody Pucharu Świata w Courchevel - Slalom Kobiety, 2. przejazd'",
-      "Player.pl Eurosport 1 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
       "Player.pl Eurosport 4 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
-      "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'"
+      "Player.pl Eurosport 3 跳过无法翻译的标题：'Tenis: Turniej French Open 2026 - mecz finałowy gry pojedynczej kobiet: Maja Chwalińska - Mirra Andriejewa'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Biegi narciarskie: Tour de Ski w Les Rousses - biegi sprinterskie stylem klasycznym kobiet i mężczyzn'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Biegi narciarskie: Tour de Ski w Les Rousses - kwalifikacje do biegów sprinterskich stylem klasycznym kobiet i mężczyzn'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Biegi narciarskie: Tour de Ski w Les Rousses - biegi sprinterskie stylem klasycznym kobiet i mężczyzn'",
+      "Player.pl Eurosport 1 跳过无法翻译的标题：'Biegi narciarskie: Tour de Ski w Les Rousses - biegi sprinterskie stylem klasycznym kobiet i mężczyzn'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Biegi narciarskie: Tour de Ski w Les Rousses - biegi sprinterskie stylem klasycznym kobiet i mężczyzn'",
+      "Player.pl Eurosport 2 跳过无法翻译的标题：'Biegi narciarskie: Tour de Ski w Les Rousses - biegi sprinterskie stylem klasycznym kobiet i mężczyzn'"
     ]
   },
   "canalplus_fr": {
     "status": "ok",
-    "records": 110,
+    "records": 66,
     "notes": [
       "Canal+ 官方 API 不可用（403 rate limited: https://hodor.canalplus.pro/api/v2/mycanal/authenticate.json/webapp/6.0?experiments=beta-test-one-tv-guide:control），回退到 epg.pw"
     ]
   },
   "telus_tvplus": {
     "status": "ok",
-    "records": 1302,
+    "records": 1304,
     "notes": [
       "Telus Love Nature 的频道号为 15130（配置为 713），仍按频道名继续采集。",
       "Telus TV+（telus.prod.g.telustvplus.com）频道目录未找到 Travelxp 4K HDR，已跳过该频道。",
@@ -94,35 +106,35 @@
   },
   "peacock": {
     "status": "ok",
-    "records": 42
+    "records": 40
   },
   "pluto_tv": {
     "status": "ok",
-    "records": 21
+    "records": 28
   },
   "epgshare": {
     "status": "ok",
-    "records": 1042
+    "records": 1054
   },
   "sling": {
     "status": "ok",
-    "records": 177
+    "records": 180
   },
   "espn": {
     "status": "ok",
-    "records": 511
+    "records": 513
   },
   "usanetwork": {
     "status": "ok",
-    "records": 177
+    "records": 176
   },
   "xmltv": {
     "status": "ok",
     "channels": 202,
-    "programmes": 22653,
+    "programmes": 22834,
     "xml_file": "data/epg.xml",
     "gzip_file": "data/epg.xml.gz"
   },
-  "generated_at": "2026-12-24T23:27:47Z",
-  "total_records": 22653
+  "generated_at": "2026-12-25T23:23:48Z",
+  "total_records": 22834
 }
